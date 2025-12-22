@@ -1,23 +1,362 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  
+  
+  <title>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음집</title>
+ 
+  
+  
+  
+  <style>
+        :root {
+            --bg-color: #f8faff;
+            --primary-color: #6c5ce7;
+            --accent-color: #00cec9;
+            --text-main: #2d3436;
+            --text-sub: #636e72;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #a29bfe, #6c5ce7);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 { margin: 0; font-size: 2.5rem; letter-spacing: -1px; }
+        header p { opacity: 0.9; font-weight: 300; }
+
+        .container {
+            max-width: 1200px;
+            margin: -40px auto 100px;
+            padding: 0 20px;
+        }
+
+        .category-section {
+            margin-bottom: 60px;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            padding-left: 15px;
+            border-left: 5px solid var(--primary-color);
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(108, 92, 231, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(108, 92, 231, 0.15);
+        }
+
+        .card a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .card .title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .card .desc {
+            font-size: 0.9rem;
+            color: var(--text-sub);
+            word-break: keep-all;
+        }
+
+        .card .badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--accent-color);
+            color: white;
+            padding: 15px 15px 5px 5px;
+            border-radius: 50%;
+            font-size: 0.7rem;
+            opacity: 0.1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-sub);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음집</h1>
+</header>
+
+<div class="container" id="content-area">
+    </div>
+
+<footer>
+    <p>&copy; 2024 Intelligent Insurance Guide. All rights reserved.</p>
+</footer>
+
+<script>
+    const rawData = [
+        {k: "자동차보험료비교견적사이트", l: "https://directapmoa.withusdone.com/"},
+        {k: "자동차보험비교", l: "https://directapmob.withusdone.com/"},
+        {k: "자동차보험료비교견적", l: "https://directapmoc.withusdone.com/"},
+        {k: "자동차다이렉트보험", l: "https://directapmod.withusdone.com/"},
+        {k: "자동차보험다이렉트", l: "https://directapmoe.withusdone.com/"},
+        {k: "자동차 다이렉트 비교 견적 사이트 추천", l: "https://directapmof.withusdone.com/"},
+        {k: "자동차보험료계산", l: "https://directapmog.withusdone.com/"},
+        {k: "다이렉트자동차보험비교", l: "https://directapmoh.withusdone.com/"},
+        {k: "자동차보험할증기준", l: "https://directapmoi.withusdone.com/"},
+        {k: "자동차책임보험", l: "https://directapmoj.withusdone.com/"},
+        {k: "자동차보험료1년", l: "https://directapmok.withusdone.com/"},
+        {k: "자동차보험조회", l: "https://directapmol.withusdone.com/"},
+        {k: "자동차보험할증", l: "https://directapmom.withusdone.com/"},
+        {k: "다이렉트자동차보험비교견적사이트", l: "https://directapmon.withusdone.com/"},
+        {k: "자동차보험비교견적", l: "https://directapmoo.withusdone.com/"},
+        {k: "다이렉트자동차보험료비교견적사이트", l: "https://directapmop.withusdone.com/"},
+        {k: "자동차보험료비교", l: "https://directapmoq.withusdone.com/"},
+        {k: "자동차보험료계산기", l: "https://directapmor.withusdone.com/"},
+        {k: "자동차보험동일증권", l: "https://directapmos.withusdone.com/"},
+        {k: "다이렉트자동차보험비교견적", l: "https://directapmot.withusdone.com/"},
+        {k: "자동차보험비교견적사이트", l: "https://directapmou.withusdone.com/"},
+        {k: "자동차종합보험", l: "https://directapmov.withusdone.com/"},
+        {k: "내자동차보험조회", l: "https://directapmow.withusdone.com/"},
+        {k: "자동차보험종류", l: "https://directapmox.withusdone.com/"},
+        {k: "자동차보험료할증", l: "https://directapmoy.withusdone.com/"},
+        {k: "자동차다이렉트보험비교", l: "https://directapmoz.withusdone.com/"},
+        {k: "자동차보험다이렉트비교", l: "https://directbpmoa.withusdone.com/"},
+        {k: "자동차보험확인", l: "https://directbpmob.withusdone.com/"},
+        {k: "차보험료", l: "https://directbpmoc.withusdone.com/"},
+        {k: "20대자동차보험료", l: "https://directbpmod.withusdone.com/"},
+        {k: "자동차보험미가입과태료", l: "https://directbpmoe.withusdone.com/"},
+        {k: "자동차보험견적", l: "https://directbpmof.withusdone.com/"},
+        {k: "차보험", l: "https://directbpmog.withusdone.com/"},
+        {k: "자동차보험갱신", l: "https://directbpmoh.withusdone.com/"},
+        {k: "자동차보험추천", l: "https://directbpmoi.withusdone.com/"},
+        {k: "자동차보험나이", l: "https://directbpmoj.withusdone.com/"},
+        {k: "자동차보험비교사이트", l: "https://directbpmok.withusdone.com/"},
+        {k: "자동차보험이력조회", l: "https://directbpmol.withusdone.com/"},
+        {k: "자동차보험가족한정범위", l: "https://directbpmom.withusdone.com/"},
+        {k: "자동차보험자기부담금", l: "https://directbpmon.withusdone.com/"},
+        {k: "자동차보험경력인정", l: "https://directbpmoo.withusdone.com/"},
+        {k: "자동차의무보험", l: "https://directbpmop.withusdone.com/"},
+        {k: "자동차보험가입", l: "https://directbpmoq.withusdone.com/"},
+        {k: "다이렉트자동차보험료", l: "https://directbpmor.withusdone.com/"},
+        {k: "자동차상해특약", l: "https://directbpmos.withusdone.com/"},
+        {k: "자동차보험료조회", l: "https://directbpmot.withusdone.com/"},
+        {k: "다이렉트자동차보험비교사이트", l: "https://directbpmou.withusdone.com/"},
+        {k: "경차보험료", l: "https://directbpmov.withusdone.com/"},
+        {k: "자동차다이렉트보험비교견적사이트", l: "https://directbpmow.withusdone.com/"},
+        {k: "자동차보험대물배상", l: "https://directbpmox.withusdone.com/"},
+        {k: "자동차보험자차", l: "https://directbpmoy.withusdone.com/"},
+        {k: "자동차보험할부", l: "https://directcpmoa.withusdone.com/"},
+        {k: "자동차보험료인상", l: "https://directcpmoc.withusdone.com/"},
+        {k: "외제차보험", l: "https://directcpmod.withusdone.com/"},
+        {k: "자동차보험승계", l: "https://directcpmoe.withusdone.com/"},
+        {k: "자동차보험할인할증등급", l: "https://directcpmof.withusdone.com/"},
+        {k: "자동차보험갱신기간", l: "https://directcpmog.withusdone.com/"},
+        {k: "자동차보험등급", l: "https://directcpmoh.withusdone.com/"},
+        {k: "자동차보험만기", l: "https://directcpmoi.withusdone.com/"},
+        {k: "자동차보험만기일", l: "https://directcpmoj.withusdone.com/"},
+        {k: "자동차공동명의보험", l: "https://directcpmok.withusdone.com/"},
+        {k: "다이렉트자동차보험료비교견적", l: "https://directcpmol.withusdone.com/"},
+        {k: "자동차보험 신규", l: "https://directcpmom.withusdone.com/"},
+        {k: "다이렉트차보험비교", l: "https://directcpmon.withusdone.com/"},
+        {k: "자동차보험가입조회", l: "https://directcpmoo.withusdone.com/"},
+        {k: "자동차보험계산", l: "https://directcpmop.withusdone.com/"},
+        {k: "자동차책임보험가입", l: "https://directcpmoq.withusdone.com/"},
+        {k: "내차보험조회", l: "https://directcpmor.withusdone.com/"},
+        {k: "다이렉트자동차보험료비교", l: "https://directcpmos.withusdone.com/"},
+        {k: "내가가입한자동차보험조회", l: "https://directcpmot.withusdone.com/"},
+        {k: "자동차책임보험가격", l: "https://directcpmou.withusdone.com/"},
+        {k: "자차보험자기부담금", l: "https://directcpmov.withusdone.com/"},
+        {k: "자동차보험사", l: "https://directcpmow.withusdone.com/"},
+        {k: "자동차보험변경", l: "https://directcpmox.withusdone.com/"},
+        {k: "자동차보험회사", l: "https://directcpmoy.withusdone.com/"},
+        {k: "자동차누구나보험", l: "https://directcpmoz.withusdone.com/"},
+        {k: "자동차보험부모님", l: "https://directdpmoa.withusdone.com/"},
+        {k: "자동차보험지정1인", l: "https://directdpmob.withusdone.com/"},
+        {k: "자동차보험자상", l: "https://directdpmoc.withusdone.com/"},
+        {k: "전기차보험료비교", l: "https://directdpmod.withusdone.com/"},
+        {k: "자동차상해보험", l: "https://directdpmoe.withusdone.com/"},
+        {k: "차량보험료", l: "https://directdpmof.withusdone.com/"},
+        {k: "자동차보험가입경력", l: "https://directdpmog.withusdone.com/"},
+        {k: "자동차보험견적비교사이트", l: "https://directdpmoh.withusdone.com/"},
+        {k: "자동차보험순위", l: "https://directdpmoi.withusdone.com/"},
+        {k: "자동차가족보험", l: "https://directdpmoj.withusdone.com/"},
+        {k: "다이렉트자동차보험견적", l: "https://directdpmok.withusdone.com/"},
+        {k: "자동차보험 인상", l: "https://directdpmol.withusdone.com/"},
+        {k: "첫차보험료", l: "https://directdpmom.withusdone.com/"},
+        {k: "자동차보험사고할증", l: "https://directdpmon.withusdone.com/"},
+        {k: "자동차보험자동차상해", l: "https://directdpmoo.withusdone.com/"},
+        {k: "차량보험가입조회", l: "https://directdpmop.withusdone.com/"},
+        {k: "자동차보험싼곳", l: "https://directdpmoq.withusdone.com/"},
+        {k: "법인자동차보험", l: "https://directdpmor.withusdone.com/"},
+        {k: "자동차보험이전", l: "https://directdpmos.withusdone.com/"},
+        {k: "차량보험조회", l: "https://directdpmot.withusdone.com/"},
+        {k: "자동차보험저렴한곳", l: "https://directdpmou.withusdone.com/"},
+        {k: "자동차보험인터넷", l: "https://directdpmov.withusdone.com/"},
+        {k: "자동차보험벌금", l: "https://directdpmow.withusdone.com/"},
+        {k: "자동차보험할증조회", l: "https://directdpmox.withusdone.com/"},
+        {k: "자동차보험차량변경", l: "https://directdpmoy.withusdone.com/"},
+        {k: "자차보험뜻", l: "https://directdpmoz.withusdone.com/"},
+        {k: "타는만큼내는보험", l: "https://directepmoa.withusdone.com/"},
+        {k: "자동차보험가격", l: "https://directepmob.withusdone.com/"},
+        {k: "자동차자차보험", l: "https://directepmoc.withusdone.com/"},
+        {k: "자동차보험다이렉트견적", l: "https://directepmod.withusdone.com/"},
+        {k: "자동차명의이전보험", l: "https://directepmoe.withusdone.com/"},
+        {k: "저렴한자동차보험", l: "https://directepmof.withusdone.com/"},
+        {k: "자동차보험안들면", l: "https://directepmog.withusdone.com/"},
+        {k: "자동차책임보험한도", l: "https://directepmoh.withusdone.com/"},
+        {k: "자동차2대보험", l: "https://directepmoi.withusdone.com/"},
+        {k: "자동차 보험 인상률", l: "https://directepmoj.withusdone.com/"},
+        {k: "중고차보험", l: "https://directepmok.withusdone.com/"},
+        {k: "신차보험가입", l: "https://directepmol.withusdone.com/"},
+        {k: "내자동차보험찾기", l: "https://directepmom.withusdone.com/"},
+        {k: "자동차보험미가입", l: "https://directepmon.withusdone.com/"},
+        {k: "자동차보험혜택", l: "https://directepmoo.withusdone.com/"},
+        {k: "자차보험이란", l: "https://directepmop.withusdone.com/"},
+        {k: "자동차보험누구나", l: "https://directepmoq.withusdone.com/"},
+        {k: "자동차보험할인등급", l: "https://directepmor.withusdone.com/"},
+        {k: "자동차보험료할인", l: "https://directepmos.withusdone.com/"},
+        {k: "자동차보험차량가액", l: "https://directepmot.withusdone.com/"},
+        {k: "자동차보험대물", l: "https://directepmou.withusdone.com/"},
+        {k: "자동차보험일년", l: "https://directepmov.withusdone.com/"},
+        {k: "자동차보험명의변경", l: "https://directepmow.withusdone.com/"},
+        {k: "자동차보험책임보험", l: "https://directepmox.withusdone.com/"},
+        {k: "자동차보험가입확인", l: "https://directepmoy.withusdone.com/"},
+        {k: "다이렉트자동차보험사이트", l: "https://directfpmob.withusdone.com/"},
+        {k: "자동차보험1인추가", l: "https://directfpmoc.withusdone.com/"},
+        {k: "자동차보험1년가격", l: "https://directfpmod.withusdone.com/"},
+        {k: "자동차보험비", l: "https://directfpmoe.withusdone.com/"},
+        {k: "자동차보험등급조회", l: "https://directfpmof.withusdone.com/"},
+        {k: "자동차보험주말가입", l: "https://directfpmog.withusdone.com/"},
+        {k: "세닉 E-Tech 보험료", l: "https://directfpmoh.withusdone.com/"},
+        {k: "자동차보험피보험자", l: "https://directfpmoi.withusdone.com/"},
+        {k: "자동차보험가족추가", l: "https://directfpmoj.withusdone.com/"},
+        {k: "자동차보험운전경력", l: "https://directfpmok.withusdone.com/"},
+        {k: "신차자동차보험", l: "https://directfpmol.withusdone.com/"},
+        {k: "자동차보험찾기", l: "https://directfpmom.withusdone.com/"},
+        {k: "자동차보험무이자할부", l: "https://directfpmoo.withusdone.com/"},
+        {k: "차보험료계산", l: "https://directfpmor.withusdone.com/"},
+        {k: "자차할증", l: "https://directfpmos.withusdone.com/"},
+        {k: "자동차보험명의", l: "https://directfpmot.withusdone.com/"}
+    ];
+
+    const messages = [
+        "지갑의 무게를 가볍게, 마음의 무게는 든든하게!",
+        "단 1분 투자로 1년의 안심을 설계하세요.",
+        "복잡한 숫자의 나열 대신, 당신에게 꼭 맞는 최적의 해답.",
+        "놓치고 있던 숨은 혜택, 여기서 다시 발견할 시간.",
+        "오늘의 비교가 내일의 여유로운 드라이빙을 만듭니다.",
+        "전문가의 시선으로 골라낸 가장 합리적인 루트.",
+        "보험, 이제는 어렵지 않게 당신의 언어로 풀이합니다.",
+        "안전은 기본, 가격은 마법처럼 놀라운 변화.",
+        "베테랑 드라이버들이 선택한 바로 그 데이터.",
+        "예상치 못한 순간에도 당신을 지켜줄 든든한 등대."
+    ];
+
+    const categories = [
+        "실시간 통합 견적", "특약 및 혜택 집중", "보험료 다이어트", "초보&20대 맞춤", 
+        "의무&책임 가이드", "관리 및 조회 서비스", "사고 및 할증 분석", "차종별 맞춤형",
+        "명의 및 승계 솔루션", "다이렉트 프리미엄"
+    ];
+
+    function shuffle(array) {
+        return array.sort(() => Math.random() - 0.5);
+    }
+
+    function generatePage() {
+        const contentArea = document.getElementById('content-area');
+        const selectedData = shuffle([...rawData]).slice(0, 80);
+        const shuffledCategories = shuffle([...categories]);
+        
+        let dataIndex = 0;
+        const itemsPerCategory = Math.floor(selectedData.length / shuffledCategories.length);
+
+        shuffledCategories.forEach((cat, idx) => {
+            const section = document.createElement('div');
+            section.className = 'category-section';
+            
+            const title = document.createElement('h2');
+            title.className = 'category-title';
+            title.innerText = cat;
+            section.appendChild(title);
+
+            const grid = document.createElement('div');
+            grid.className = 'grid';
+
+            // 각 카테고리별로 8개 내외 배정
+            for(let i=0; i < 8 && dataIndex < selectedData.length; i++) {
+                const item = selectedData[dataIndex++];
+                const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+                
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.innerHTML = `
+                    <a href="${item.l}" target="_blank">
+                        <span class="badge">INFO</span>
+                        <span class="title">${item.k}</span>
+                        <span class="desc">${randomMsg}</span>
+                    </a>
+                `;
+                grid.appendChild(card);
+            }
+            
+            section.appendChild(grid);
+            contentArea.appendChild(section);
+        });
+    }
+
+    window.onload = generatePage;
+</script>
+
+</body>
 </html>
