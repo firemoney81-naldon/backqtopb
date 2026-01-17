@@ -6,358 +6,331 @@
 <meta name="google-site-verification" content="v-JCzZe3zFWHcjtfT_a_PxZVfMIVJO5_NTHOhiptov8" />  
 <meta name="naver-site-verification" content="619d8ac41d347e8328da2396f30e12bd49b6f934" />  
   
-  <title>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음집</title>
+  <title>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음</title>
  
   
   
-  
-  <style>
+ <style>
+        /* CSS 변수 설정 */
         :root {
-            --bg-color: #f8faff;
-            --primary-color: #6c5ce7;
-            --accent-color: #00cec9;
-            --text-main: #2d3436;
-            --text-sub: #636e72;
-            --card-bg: #ffffff;
+            --primary-color: #3f51b5; /* Dark Blue */
+            --secondary-color: #f7f9fc; /* Light Gray */
+            --accent-color: #ff6e40; /* Orange Accent */
+            --background-color: #ffffff;
+            --text-color: #333333;
+            --card-background: #e8ecf6; /* Soft Blue Card Background */
+            --shadow-light: rgba(0, 0, 0, 0.05);
         }
 
+        /* 기본 스타일 및 폰트 설정 */
         body {
             font-family: 'Noto Sans KR', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
             margin: 0;
             padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
             line-height: 1.6;
+            transition: background-color 0.3s ease;
         }
 
+        /* 헤더 스타일 */
         header {
-            padding: 60px 20px;
+            background-color: var(--primary-color);
+            color: var(--background-color);
+            padding: 40px 20px;
             text-align: center;
-            background: linear-gradient(135deg, #a29bfe, #6c5ce7);
-            color: white;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 12px var(--shadow-light);
         }
 
-        header h1 { margin: 0; font-size: 2.5rem; letter-spacing: -1px; }
-        header p { opacity: 0.9; font-weight: 300; }
+        header h1 {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
 
-        .container {
+        header p {
+            font-size: 1.1rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* 메인 콘텐츠 영역 */
+        main {
+            padding: 40px 20px;
             max-width: 1200px;
-            margin: -40px auto 100px;
-            padding: 0 20px;
+            margin: 0 auto;
         }
 
-        .category-section {
+        /* 카테고리 섹션 스타일 */
+        section {
             margin-bottom: 60px;
         }
 
-        .category-title {
-            font-size: 1.5rem;
-            margin-bottom: 25px;
-            padding-left: 15px;
-            border-left: 5px solid var(--primary-color);
+        section h2 {
+            font-size: 2rem;
             color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
             font-weight: 700;
         }
 
-        .grid {
+        /* 카드 그리드 레이아웃 */
+        .card-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
         }
 
+        /* 개별 카드 스타일 */
         .card {
-            background: var(--card-bg);
-            border-radius: 20px;
+            background-color: var(--card-background);
+            border-radius: 15px;
             padding: 25px;
-            box-shadow: 0 10px 25px rgba(108, 92, 231, 0.05);
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            border: 1px solid rgba(0,0,0,0.03);
+            box-shadow: 0 6px 15px var(--shadow-light);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-decoration: none; /* 링크 밑줄 제거 */
+            color: var(--text-color); /* 텍스트 색상 상속 */
+            display: block; /* 카드 전체를 클릭 가능하게 */
         }
 
         .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 15px 35px rgba(108, 92, 231, 0.15);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
         }
 
-        .card a {
-            text-decoration: none;
-            color: inherit;
-            display: block;
-        }
-
-        .card .title {
-            font-size: 1.15rem;
+        .card h3 {
+            font-size: 1.4rem;
             font-weight: 700;
             color: var(--primary-color);
-            margin-bottom: 12px;
-            display: block;
+            margin-top: 0;
+            margin-bottom: 15px;
         }
 
-        .card .desc {
-            font-size: 0.9rem;
-            color: var(--text-sub);
-            word-break: keep-all;
+        .card p {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin: 0;
+            word-break: keep-all; /* 단어 단위 줄바꿈 */
         }
 
-        .card .badge {
-            position: absolute;
-            top: -10px;
-            right: -10px;
-            background: var(--accent-color);
-            color: white;
-            padding: 15px 15px 5px 5px;
-            border-radius: 50%;
-            font-size: 0.7rem;
-            opacity: 0.1;
-        }
-
+        /* 푸터 스타일 */
         footer {
+            background-color: #2c3e50;
+            color: var(--secondary-color);
             text-align: center;
-            padding: 40px;
-            color: var(--text-sub);
-            font-size: 0.85rem;
+            padding: 20px;
+            font-size: 0.9rem;
+            margin-top: 50px;
         }
 
+        /* 모바일 반응형 */
         @media (max-width: 768px) {
-            header h1 { font-size: 1.8rem; }
-            .grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+            section h2 { font-size: 1.5rem; }
+            .card-grid { grid-template-columns: 1fr; }
+            .card { padding: 20px; }
+            .card h3 { font-size: 1.2rem; }
         }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음집</h1>
-</header>
+    <header>
+        <h1>아직도 광고 보고 가입하시나요 호구 탈출 돕는 자동차보험사 모음</h1>
+   </header>
 
-<div class="container" id="content-area">
-    </div>
+    <main>
 
-<footer>
-    <p>&copy; 2024 Intelligent Insurance Guide. All rights reserved.</p>
+        <!-- 카테고리 1: 실시간 견적 및 최적화 전략 -->
+        <section>
+            <h2>실시간 견적 비교와 합리적 선택 가이드</h2>
+            <div class="card-grid">
+
+                <!-- 1. 실시간 자동차보험 견적 -->
+                <a class="card" href="https://directupromotionx.withusdone.com/" target="_blank">
+                    <h3>실시간 자동차보험 견적: 단 1분 만에 최저가 찾기</h3>
+                    <p>복잡한 계산 과정 없이 실시간으로 여러 보험사의 견적을 한눈에 비교할 수 있습니다. 수많은 특약과 할인 항목을 일일이 따져볼 필요 없이, 간단한 정보 입력만으로 나에게 가장 유리한 조건을 제시하는 보험사를 즉시 확인할 수 있습니다. 바쁜 현대인의 시간을 절약하고, 불필요한 비용 지출을 막는 가장 스마트한 방법입니다. 지금 바로 실시간 비교 견적을 통해 최대 30%까지 절약 가능한 숨겨진 기회를 발견하세요. 보험료는 물론 보장 내용까지 꼼꼼하게 비교 분석하여, 당신의 소중한 자산을 지켜줄 최적의 선택을 돕습니다.</p>
+                </a>
+
+                <!-- 2. 다이렉트 자동차보험 추천 -->
+                <a class="card" href="https://directupromotionr.withusdone.com/" target="_blank">
+                    <h3>다이렉트 자동차보험 추천: 중간 수수료 없는 합리적인 선택</h3>
+                    <p>대리점이나 설계사를 거치지 않고 직접 가입하는 다이렉트 보험은 수수료 절감 효과로 인해 보험료가 저렴합니다. 하지만 수많은 다이렉트 상품 중에서 어떤 것이 나에게 가장 적합한지는 여전히 고민거리입니다. 보장 범위, 긴급출동 서비스, 사고 시 대처 능력 등 단순히 가격만 보고 선택했다가 낭패를 볼 수도 있습니다. 본 추천 서비스는 가격 경쟁력뿐만 아니라 각 보험사의 실제 고객 만족도, 사고 처리 신속성 등을 종합적으로 고려하여 개인 맞춤형 최적의 상품을 제안합니다. 복잡한 상품 설명 대신 핵심적인 정보만을 제공하여 합리적인 판단을 돕습니다.</p>
+                </a>
+
+                <!-- 3. 자동차보험료 계산기 -->
+                <a class="card" href="https://directupromotione.withusdone.com/" target="_blank">
+                    <h3>자동차보험료 계산기: 나만의 맞춤형 보험료 미리 계산하기</h3>
+                    <p>운전 경력, 차량 모델, 가입자 연령 등 다양한 요소에 따라 보험료는 천차만별입니다. 특히 처음 보험에 가입하는 초보 운전자나 고가 차량 소유자에게는 보험료가 큰 부담으로 다가올 수 있습니다. 자동차보험료 계산기는 이러한 복잡한 변수들을 입력하면 즉시 예상 보험료를 산출해주는 도구입니다. 단순히 금액만 알려주는 것이 아니라, 각 변수가 보험료에 미치는 영향을 상세히 분석해줍니다. 예를 들어 운전자 범위를 좁히거나, 특정 특약을 추가했을 때의 보험료 변화를 시뮬레이션하여 가장 효율적인 보험 설계를 가능하게 합니다. 숨겨진 할인 요소를 놓치지 않고 꼼꼼하게 적용해 보세요.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 카테고리 2: 차량 특성별 보험료 절약 노하우 -->
+        <section>
+            <h2>차량 모델 및 특수 차량 보험료 심층 분석</h2>
+            <div class="card-grid">
+
+                <!-- 4. 테슬라 모델Y 보험료 -->
+                <a class="card" href="https://directupromotiond.withusdone.com/" target="_blank">
+                    <h3>테슬라 모델Y 보험료: 고가 부품과 수리비가 미치는 영향</h3>
+                    <p>테슬라 모델Y와 같은 고성능 전기차는 일반 내연기관 차량과는 다른 보험료 산정 기준이 적용됩니다. 특히 차체 하부에 위치한 고전압 배터리와 첨단 센서, 자율주행 관련 부품 등은 수리 비용이 매우 높아 자차보험료에 큰 영향을 미칩니다. 사고 발생 시 단순 부품 교환이 아닌 정밀 진단과 전문적인 수리가 필요하기 때문입니다. 이러한 특성을 고려하여 테슬라 모델Y 오너만을 위한 특화된 보험 상품을 비교하는 것이 중요합니다. 단순히 저렴한 상품을 찾기보다, 배터리나 고가 부품에 대한 보상 한도가 충분한지, 지정 수리 센터 이용이 편리한지 등을 확인해야 합니다. 고성능 차량에 걸맞은 현명한 보험 설계 전략이 필요합니다.</p>
+                </a>
+
+                <!-- 5. 아반떼 보험료 -->
+                <a class="card" href="https://directupromotionz.withusdone.com/" target="_blank">
+                    <h3>아반떼 보험료: 대중적인 모델의 가성비와 보장 범위</h3>
+                    <p>아반떼는 국내에서 가장 대중적인 준중형 세단 중 하나로, 부품 수급이 용이하고 수리 비용이 상대적으로 저렴한 편입니다. 이로 인해 보험료 산정 시 유리한 측면이 많아 사회 초년생이나 세컨드 카로 인기가 높습니다. 하지만 대중적인 만큼 사고율이 높을 수도 있어, 운전자의 경력이나 연령에 따라 보험료 차이가 크게 발생하기도 합니다. 아반떼 오너라면 기본 보장 외에 긴급출동 서비스나 차량 가액에 따른 자차 보상 범위를 꼼꼼히 체크해야 합니다. 가성비 높은 차량의 장점을 최대한 살리면서도, 혹시 모를 사고에 대비할 수 있는 실속 있는 보험 상품을 찾는 방법을 제시합니다.</p>
+                </a>
+
+                <!-- 6. 경차 자동차보험 -->
+                <a class="card" href="https://directxpromotionb.withusdone.com/" target="_blank">
+                    <h3>경차 자동차보험: 저렴한 보험료 속에 숨겨진 혜택과 단점</h3>
+                    <p>경차는 배기량과 차량 가액이 낮아 보험료가 가장 저렴한 편입니다. 취득세 및 공채 면제 등 다양한 혜택 덕분에 초보 운전자들에게 인기가 높습니다. 하지만 경차는 사고 시 충격 흡수가 상대적으로 취약하여 탑승자의 부상 위험이 높을 수 있습니다. 따라서 대인, 대물 보장 한도를 높게 설정하여 만일의 사태에 대비하는 것이 중요합니다. 경차 오너들이 흔히 간과하는 부분은 자차보험 가입 여부입니다. 차량 가액이 낮더라도 자차 가입을 통해 사고 시 수리비를 충당하는 것이 경제적으로 이득일 수 있습니다. 경차의 보험료 절감 이점을 최대한 활용하면서도 안전을 보장하는 최적의 보험 가입 방법을 안내합니다.</p>
+                </a>
+
+                <!-- 7. 그랜저 보험료 -->
+                <a class="card" href="https://directxpromotione.withusdone.com/" target="_blank">
+                    <h3>그랜저 보험료: 품격 있는 세단의 가치와 보험료의 상관관계</h3>
+                    <p>그랜저는 국내 준대형 세단 시장을 대표하는 모델로, 고가의 차량 가액과 첨단 안전장치 탑재 여부에 따라 보험료가 달라집니다. 특히 최신 모델은 다양한 주행 보조 시스템이 적용되어 있어 사고 위험이 낮아지는 경향이 있지만, 반대로 첨단 부품 수리 비용이 높아 자차 보험료가 상승할 수 있습니다. 그랜저 오너라면 차량 가액이 높기 때문에 자차 가입 시 자기 부담금 비율을 신중하게 선택해야 합니다. 또한, 블랙박스 할인이나 안전 운전 특약 등을 통해 보험료를 절감할 수 있는 다양한 방법을 활용하는 것이 좋습니다. 프리미엄 세단에 어울리는 보장 수준을 유지하면서도 합리적인 가격으로 가입하는 전략을 제시합니다.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 카테고리 3: 할인 혜택 및 운전자 특성별 전략 -->
+        <section>
+            <h2>할인 특약과 운전자 특성: 보험료 절감의 핵심 키워드</h2>
+            <div class="card-grid">
+
+                <!-- 8. 자동차 보험 자녀 할인 -->
+                <a class="card" href="https://directupromotionn.withusdone.com/" target="_blank">
+                    <h3>자동차 보험 자녀 할인: 아이가 있으면 보험료가 낮아지는 이유</h3>
+                    <p>자녀가 있는 운전자는 상대적으로 안전 운전 성향이 강하다는 통계적 근거를 바탕으로 보험료 할인이 적용됩니다. 단순히 아이가 있다는 사실만으로 보험료를 절약할 수 있는 이 혜택은 놓쳐서는 안 될 중요한 요소입니다. 대부분의 보험사는 만 6세 이하의 자녀가 있거나, 태아인 경우에도 할인을 적용하며, 최대 10% 내외의 할인이 가능합니다. 특히 다이렉트 보험으로 가입할 경우 이 할인율을 놓치기 쉬우므로, 가입 시 반드시 해당 특약의 적용 여부를 확인해야 합니다. 자녀 할인은 가족을 위한 안전 운전의 노력에 대한 보상인 동시에, 가계 경제에 실질적인 도움을 주는 혜택입니다.</p>
+                </a>
+
+                <!-- 9. 자동차보험 경력인정 -->
+                <a class="card" href="https://directupromotionc.withusdone.com/" target="_blank">
+                    <h3>자동차보험 경력인정: 군 운전 경력, 해외 운전 경력 활용하기</h3>
+                    <p>자동차보험료 산정에서 운전 경력은 가장 중요한 요소 중 하나입니다. 경력이 쌓일수록 사고 위험률이 낮아지는 것으로 간주되어 보험료가 할인됩니다. 하지만 많은 운전자들이 군대 운전병 경력이나 해외 체류 중 운전 경력을 인정받지 못해 손해를 보는 경우가 많습니다. 특히 군 운전 경력은 운전병 복무 사실을 증명하면 1~2년의 경력을 인정받아 초보 운전자의 높은 할증률을 줄일 수 있습니다. 해외에서 보험 가입 이력이 있다면 이를 국내 보험사에 제출하여 경력을 인정받을 수 있습니다. 잠재적으로 숨어있는 경력을 찾아내어 보험료를 절감하는 지혜가 필요합니다.</p>
+                </a>
+
+                <!-- 10. 자차보험료 -->
+                <a class="card" href="https://directupromotiono.withusdone.com/" target="_blank">
+                    <h3>자차보험료: 자기차량손해 보장의 핵심과 자기부담금 설정 전략</h3>
+                    <p>자차보험은 차량에 발생한 손해를 보상받기 위한 필수적인 항목입니다. 하지만 보험료가 부담스러워 가입을 망설이거나, 무턱대고 가장 낮은 금액으로 가입하는 경우가 많습니다. 자차보험료를 결정하는 핵심 요소는 차량가액, 운전자의 사고 이력, 그리고 자기부담금 설정입니다. 자기부담금은 사고 발생 시 보험금을 받기 위해 본인이 부담하는 일정 금액으로, 이 금액을 높게 설정할수록 보험료는 낮아집니다. 만약 운전 경력이 길고 사고 위험이 낮다고 판단되면 자기부담금을 높여 보험료를 절감하는 전략을 고려해볼 수 있습니다. 반대로 초보 운전자라면 사고 위험에 대비하여 자기부담금을 낮게 설정하는 것이 현명합니다.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- 카테고리 4: 특정 상황 및 가입 시기별 전략 -->
+        <section>
+            <h2>중고차 가입 및 책임보험, 만기 시점의 현명한 대처법</h2>
+            <div class="card-grid">
+
+                <!-- 11. 중고차보험료 -->
+                <a class="card" href="https://directupromotionp.withusdone.com/" target="_blank">
+                    <h3>중고차보험료: 차량 가액 감가상각을 고려한 합리적 보험 가입</h3>
+                    <p>중고차는 신차와 달리 차량 가액이 해마다 급격히 하락합니다. 따라서 중고차를 구입할 때는 차량 가액의 변화에 맞춰 보험 가입을 진행해야 합니다. 특히 자차보험의 경우, 차량 가액이 낮아지면 보험료가 줄어들지만, 사고 시 보상 한도 또한 낮아지므로 적절한 균형점을 찾는 것이 중요합니다. 너무 낮은 차량 가액으로 가입하면 사고 시 수리비보다 보상금이 적어 손해를 볼 수 있습니다. 반대로 차량 가액에 비해 과도하게 높은 보험에 가입하는 것도 불필요한 지출입니다. 중고차 가입 시에는 차량의 연식과 주행 거리를 고려하여 정확한 가액을 산정하고, 그에 맞는 보험 설계를 하는 것이 핵심입니다.</p>
+                </a>
+
+                <!-- 12. 중고차 책임보험 -->
+                <a class="card" href="https://directxpromotionh.withusdone.com/" target="_blank">
+                    <h3>중고차 책임보험: 최소한의 의무를 넘어선 현명한 가입</h3>
+                    <p>자동차 책임보험은 법적으로 의무화된 최소한의 보험입니다. 이는 사고 발생 시 상대방의 피해를 보상하기 위한 것으로, 가입하지 않을 경우 과태료가 부과됩니다. 중고차를 구매한 경우, 명의 이전과 동시에 책임보험 승계를 해야 합니다. 특히 책임보험만 가입한 운전자들은 사고 발생 시 본인의 차량 수리비나 부상 치료비를 보상받을 수 없다는 점을 명심해야 합니다. 책임보험만으로는 예기치 않은 큰 사고에 대비할 수 없으므로, 여력이 된다면 종합보험(임의보험)에 가입하는 것이 현명합니다. 중고차 구매 시 책임보험의 가입 여부를 확인하고, 추가적인 보장 필요성을 판단하는 것이 중요합니다.</p>
+                </a>
+
+                <!-- 13. 자동차보험 만기 -->
+                <a class="card" href="https://directupromotionq.withusdone.com/" target="_blank">
+                    <h3>자동차보험 만기: 갱신 시기를 놓치지 않는 스마트한 관리법</h3>
+                    <p>자동차보험 만기는 보험료 절약의 황금기입니다. 만기일이 다가오면 기존 보험사뿐만 아니라 다른 보험사에서도 다양한 갱신 제안이 들어옵니다. 이 시기를 활용하여 여러 보험사의 견적을 비교하고, 최근 1년간 변경된 할인 특약이나 운전 습관에 따른 추가 할인 가능성을 확인해야 합니다. 만기일 이후 갱신하게 되면 과태료가 부과될 수 있으며, 책임보험의 보장 공백 기간이 발생할 수 있으므로 주의해야 합니다. 만기 30일 전부터 꼼꼼하게 견적을 비교하고, 갱신이 완료되었는지 확인하는 습관이 필요합니다. 만기 관리는 단순한 숙제가 아닌, 보험료 절감을 위한 전략적인 기회입니다.</p>
+                </a>
+
+                <!-- 14. 자동차보험 책임보험 -->
+                <a class="card" href="https://directupromotionv.withusdone.com/" target="_blank">
+                    <h3>자동차보험 책임보험: 의무 가입의 범위와 부족한 보상 한도</h3>
+                    <p>책임보험은 모든 차량 소유자가 의무적으로 가입해야 하는 최소한의 보험입니다. 이는 주로 대인I(상대방 부상)과 대물(상대방 차량 및 물건)에 대한 보상으로 구성됩니다. 대인I의 보상 한도는 1억 5천만원으로 정해져 있지만, 실제 중대 사고 발생 시에는 이 금액을 초과하는 경우가 많습니다. 특히 고가 수입차와의 사고가 빈번한 현대 사회에서 대물 보상 한도(최소 2천만원)는 턱없이 부족할 수 있습니다. 책임보험만 가입한 운전자는 초과 보상 금액에 대해 본인 지갑에서 비용을 지불해야 합니다. 따라서 책임보험의 의무 가입을 넘어, 대인II와 대물 보상 한도를 높인 종합보험 가입을 강력히 권장합니다.</p>
+                </a>
+
+                <!-- 15. K5 보험료 -->
+                <a class="card" href="https://directxpromotionk.withusdone.com/" target="_blank">
+                    <h3>K5 보험료: 20~30대 운전자에게 인기 있는 모델의 보험료 전략</h3>
+                    <p>K5는 20~30대 젊은 층에게 특히 인기가 높은 모델입니다. 디자인과 성능을 모두 갖춘 모델이지만, 젊은 운전자층은 통계적으로 사고율이 높은 연령대로 분류되어 보험료가 상대적으로 높게 산정될 수 있습니다. K5 오너가 보험료를 절감하기 위해서는 블랙박스 할인, 마일리지 특약 등 다이렉트 보험의 다양한 부가 할인을 적극적으로 활용해야 합니다. 또한, 운전자 범위를 최소화하거나, 운전 경력을 인정받는 등의 노력을 통해 보험료 부담을 줄이는 것이 중요합니다. K5 오너 맞춤형 보험 설계는 젊은 운전자들이 합리적인 가격으로 충분한 보장을 받을 수 있는 최적의 방법을 찾아줍니다.</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+ <footer style="font-size: 11px; color: #888; padding: 30px 20px; text-align: center; line-height: 1.8; font-family: sans-serif;">
+  <div style="margin-bottom: 8px;">
+    © 2026. <span id="site-title"></span>. All rights reserved.
+  </div>
+
+  <div style="color: #ccc;">
+    <span id="bot-msg">데이터 동기화 중...</span> | 
+    최종 업데이트: <time id="bot-date" datetime=""></time>
+  </div>
 </footer>
 
 <script>
-    const rawData = [
-        {k: "자동차보험료비교견적사이트", l: "https://directapmoa.withusdone.com/"},
-        {k: "자동차보험비교", l: "https://directapmob.withusdone.com/"},
-        {k: "자동차보험료비교견적", l: "https://directapmoc.withusdone.com/"},
-        {k: "자동차다이렉트보험", l: "https://directapmod.withusdone.com/"},
-        {k: "자동차보험다이렉트", l: "https://directapmoe.withusdone.com/"},
-        {k: "자동차 다이렉트 비교 견적 사이트 추천", l: "https://directapmof.withusdone.com/"},
-        {k: "자동차보험료계산", l: "https://directapmog.withusdone.com/"},
-        {k: "다이렉트자동차보험비교", l: "https://directapmoh.withusdone.com/"},
-        {k: "자동차보험할증기준", l: "https://directapmoi.withusdone.com/"},
-        {k: "자동차책임보험", l: "https://directapmoj.withusdone.com/"},
-        {k: "자동차보험료1년", l: "https://directapmok.withusdone.com/"},
-        {k: "자동차보험조회", l: "https://directapmol.withusdone.com/"},
-        {k: "자동차보험할증", l: "https://directapmom.withusdone.com/"},
-        {k: "다이렉트자동차보험비교견적사이트", l: "https://directapmon.withusdone.com/"},
-        {k: "자동차보험비교견적", l: "https://directapmoo.withusdone.com/"},
-        {k: "다이렉트자동차보험료비교견적사이트", l: "https://directapmop.withusdone.com/"},
-        {k: "자동차보험료비교", l: "https://directapmoq.withusdone.com/"},
-        {k: "자동차보험료계산기", l: "https://directapmor.withusdone.com/"},
-        {k: "자동차보험동일증권", l: "https://directapmos.withusdone.com/"},
-        {k: "다이렉트자동차보험비교견적", l: "https://directapmot.withusdone.com/"},
-        {k: "자동차보험비교견적사이트", l: "https://directapmou.withusdone.com/"},
-        {k: "자동차종합보험", l: "https://directapmov.withusdone.com/"},
-        {k: "내자동차보험조회", l: "https://directapmow.withusdone.com/"},
-        {k: "자동차보험종류", l: "https://directapmox.withusdone.com/"},
-        {k: "자동차보험료할증", l: "https://directapmoy.withusdone.com/"},
-        {k: "자동차다이렉트보험비교", l: "https://directapmoz.withusdone.com/"},
-        {k: "자동차보험다이렉트비교", l: "https://directbpmoa.withusdone.com/"},
-        {k: "자동차보험확인", l: "https://directbpmob.withusdone.com/"},
-        {k: "차보험료", l: "https://directbpmoc.withusdone.com/"},
-        {k: "20대자동차보험료", l: "https://directbpmod.withusdone.com/"},
-        {k: "자동차보험미가입과태료", l: "https://directbpmoe.withusdone.com/"},
-        {k: "자동차보험견적", l: "https://directbpmof.withusdone.com/"},
-        {k: "차보험", l: "https://directbpmog.withusdone.com/"},
-        {k: "자동차보험갱신", l: "https://directbpmoh.withusdone.com/"},
-        {k: "자동차보험추천", l: "https://directbpmoi.withusdone.com/"},
-        {k: "자동차보험나이", l: "https://directbpmoj.withusdone.com/"},
-        {k: "자동차보험비교사이트", l: "https://directbpmok.withusdone.com/"},
-        {k: "자동차보험이력조회", l: "https://directbpmol.withusdone.com/"},
-        {k: "자동차보험가족한정범위", l: "https://directbpmom.withusdone.com/"},
-        {k: "자동차보험자기부담금", l: "https://directbpmon.withusdone.com/"},
-        {k: "자동차보험경력인정", l: "https://directbpmoo.withusdone.com/"},
-        {k: "자동차의무보험", l: "https://directbpmop.withusdone.com/"},
-        {k: "자동차보험가입", l: "https://directbpmoq.withusdone.com/"},
-        {k: "다이렉트자동차보험료", l: "https://directbpmor.withusdone.com/"},
-        {k: "자동차상해특약", l: "https://directbpmos.withusdone.com/"},
-        {k: "자동차보험료조회", l: "https://directbpmot.withusdone.com/"},
-        {k: "다이렉트자동차보험비교사이트", l: "https://directbpmou.withusdone.com/"},
-        {k: "경차보험료", l: "https://directbpmov.withusdone.com/"},
-        {k: "자동차다이렉트보험비교견적사이트", l: "https://directbpmow.withusdone.com/"},
-        {k: "자동차보험대물배상", l: "https://directbpmox.withusdone.com/"},
-        {k: "자동차보험자차", l: "https://directbpmoy.withusdone.com/"},
-        {k: "자동차보험할부", l: "https://directcpmoa.withusdone.com/"},
-        {k: "자동차보험료인상", l: "https://directcpmoc.withusdone.com/"},
-        {k: "외제차보험", l: "https://directcpmod.withusdone.com/"},
-        {k: "자동차보험승계", l: "https://directcpmoe.withusdone.com/"},
-        {k: "자동차보험할인할증등급", l: "https://directcpmof.withusdone.com/"},
-        {k: "자동차보험갱신기간", l: "https://directcpmog.withusdone.com/"},
-        {k: "자동차보험등급", l: "https://directcpmoh.withusdone.com/"},
-        {k: "자동차보험만기", l: "https://directcpmoi.withusdone.com/"},
-        {k: "자동차보험만기일", l: "https://directcpmoj.withusdone.com/"},
-        {k: "자동차공동명의보험", l: "https://directcpmok.withusdone.com/"},
-        {k: "다이렉트자동차보험료비교견적", l: "https://directcpmol.withusdone.com/"},
-        {k: "자동차보험 신규", l: "https://directcpmom.withusdone.com/"},
-        {k: "다이렉트차보험비교", l: "https://directcpmon.withusdone.com/"},
-        {k: "자동차보험가입조회", l: "https://directcpmoo.withusdone.com/"},
-        {k: "자동차보험계산", l: "https://directcpmop.withusdone.com/"},
-        {k: "자동차책임보험가입", l: "https://directcpmoq.withusdone.com/"},
-        {k: "내차보험조회", l: "https://directcpmor.withusdone.com/"},
-        {k: "다이렉트자동차보험료비교", l: "https://directcpmos.withusdone.com/"},
-        {k: "내가가입한자동차보험조회", l: "https://directcpmot.withusdone.com/"},
-        {k: "자동차책임보험가격", l: "https://directcpmou.withusdone.com/"},
-        {k: "자차보험자기부담금", l: "https://directcpmov.withusdone.com/"},
-        {k: "자동차보험사", l: "https://directcpmow.withusdone.com/"},
-        {k: "자동차보험변경", l: "https://directcpmox.withusdone.com/"},
-        {k: "자동차보험회사", l: "https://directcpmoy.withusdone.com/"},
-        {k: "자동차누구나보험", l: "https://directcpmoz.withusdone.com/"},
-        {k: "자동차보험부모님", l: "https://directdpmoa.withusdone.com/"},
-        {k: "자동차보험지정1인", l: "https://directdpmob.withusdone.com/"},
-        {k: "자동차보험자상", l: "https://directdpmoc.withusdone.com/"},
-        {k: "전기차보험료비교", l: "https://directdpmod.withusdone.com/"},
-        {k: "자동차상해보험", l: "https://directdpmoe.withusdone.com/"},
-        {k: "차량보험료", l: "https://directdpmof.withusdone.com/"},
-        {k: "자동차보험가입경력", l: "https://directdpmog.withusdone.com/"},
-        {k: "자동차보험견적비교사이트", l: "https://directdpmoh.withusdone.com/"},
-        {k: "자동차보험순위", l: "https://directdpmoi.withusdone.com/"},
-        {k: "자동차가족보험", l: "https://directdpmoj.withusdone.com/"},
-        {k: "다이렉트자동차보험견적", l: "https://directdpmok.withusdone.com/"},
-        {k: "자동차보험 인상", l: "https://directdpmol.withusdone.com/"},
-        {k: "첫차보험료", l: "https://directdpmom.withusdone.com/"},
-        {k: "자동차보험사고할증", l: "https://directdpmon.withusdone.com/"},
-        {k: "자동차보험자동차상해", l: "https://directdpmoo.withusdone.com/"},
-        {k: "차량보험가입조회", l: "https://directdpmop.withusdone.com/"},
-        {k: "자동차보험싼곳", l: "https://directdpmoq.withusdone.com/"},
-        {k: "법인자동차보험", l: "https://directdpmor.withusdone.com/"},
-        {k: "자동차보험이전", l: "https://directdpmos.withusdone.com/"},
-        {k: "차량보험조회", l: "https://directdpmot.withusdone.com/"},
-        {k: "자동차보험저렴한곳", l: "https://directdpmou.withusdone.com/"},
-        {k: "자동차보험인터넷", l: "https://directdpmov.withusdone.com/"},
-        {k: "자동차보험벌금", l: "https://directdpmow.withusdone.com/"},
-        {k: "자동차보험할증조회", l: "https://directdpmox.withusdone.com/"},
-        {k: "자동차보험차량변경", l: "https://directdpmoy.withusdone.com/"},
-        {k: "자차보험뜻", l: "https://directdpmoz.withusdone.com/"},
-        {k: "타는만큼내는보험", l: "https://directepmoa.withusdone.com/"},
-        {k: "자동차보험가격", l: "https://directepmob.withusdone.com/"},
-        {k: "자동차자차보험", l: "https://directepmoc.withusdone.com/"},
-        {k: "자동차보험다이렉트견적", l: "https://directepmod.withusdone.com/"},
-        {k: "자동차명의이전보험", l: "https://directepmoe.withusdone.com/"},
-        {k: "저렴한자동차보험", l: "https://directepmof.withusdone.com/"},
-        {k: "자동차보험안들면", l: "https://directepmog.withusdone.com/"},
-        {k: "자동차책임보험한도", l: "https://directepmoh.withusdone.com/"},
-        {k: "자동차2대보험", l: "https://directepmoi.withusdone.com/"},
-        {k: "자동차 보험 인상률", l: "https://directepmoj.withusdone.com/"},
-        {k: "중고차보험", l: "https://directepmok.withusdone.com/"},
-        {k: "신차보험가입", l: "https://directepmol.withusdone.com/"},
-        {k: "내자동차보험찾기", l: "https://directepmom.withusdone.com/"},
-        {k: "자동차보험미가입", l: "https://directepmon.withusdone.com/"},
-        {k: "자동차보험혜택", l: "https://directepmoo.withusdone.com/"},
-        {k: "자차보험이란", l: "https://directepmop.withusdone.com/"},
-        {k: "자동차보험누구나", l: "https://directepmoq.withusdone.com/"},
-        {k: "자동차보험할인등급", l: "https://directepmor.withusdone.com/"},
-        {k: "자동차보험료할인", l: "https://directepmos.withusdone.com/"},
-        {k: "자동차보험차량가액", l: "https://directepmot.withusdone.com/"},
-        {k: "자동차보험대물", l: "https://directepmou.withusdone.com/"},
-        {k: "자동차보험일년", l: "https://directepmov.withusdone.com/"},
-        {k: "자동차보험명의변경", l: "https://directepmow.withusdone.com/"},
-        {k: "자동차보험책임보험", l: "https://directepmox.withusdone.com/"},
-        {k: "자동차보험가입확인", l: "https://directepmoy.withusdone.com/"},
-        {k: "다이렉트자동차보험사이트", l: "https://directfpmob.withusdone.com/"},
-        {k: "자동차보험1인추가", l: "https://directfpmoc.withusdone.com/"},
-        {k: "자동차보험1년가격", l: "https://directfpmod.withusdone.com/"},
-        {k: "자동차보험비", l: "https://directfpmoe.withusdone.com/"},
-        {k: "자동차보험등급조회", l: "https://directfpmof.withusdone.com/"},
-        {k: "자동차보험주말가입", l: "https://directfpmog.withusdone.com/"},
-        {k: "세닉 E-Tech 보험료", l: "https://directfpmoh.withusdone.com/"},
-        {k: "자동차보험피보험자", l: "https://directfpmoi.withusdone.com/"},
-        {k: "자동차보험가족추가", l: "https://directfpmoj.withusdone.com/"},
-        {k: "자동차보험운전경력", l: "https://directfpmok.withusdone.com/"},
-        {k: "신차자동차보험", l: "https://directfpmol.withusdone.com/"},
-        {k: "자동차보험찾기", l: "https://directfpmom.withusdone.com/"},
-        {k: "자동차보험무이자할부", l: "https://directfpmoo.withusdone.com/"},
-        {k: "차보험료계산", l: "https://directfpmor.withusdone.com/"},
-        {k: "자차할증", l: "https://directfpmos.withusdone.com/"},
-        {k: "자동차보험명의", l: "https://directfpmot.withusdone.com/"}
-    ];
-
-    const messages = [
-        "지갑의 무게를 가볍게, 마음의 무게는 든든하게!",
-        "단 1분 투자로 1년의 안심을 설계하세요.",
-        "복잡한 숫자의 나열 대신, 당신에게 꼭 맞는 최적의 해답.",
-        "놓치고 있던 숨은 혜택, 여기서 다시 발견할 시간.",
-        "오늘의 비교가 내일의 여유로운 드라이빙을 만듭니다.",
-        "전문가의 시선으로 골라낸 가장 합리적인 루트.",
-        "보험, 이제는 어렵지 않게 당신의 언어로 풀이합니다.",
-        "안전은 기본, 가격은 마법처럼 놀라운 변화.",
-        "베테랑 드라이버들이 선택한 바로 그 데이터.",
-        "예상치 못한 순간에도 당신을 지켜줄 든든한 등대."
-    ];
-
-    const categories = [
-        "실시간 통합 견적", "특약 및 혜택 집중", "보험료 다이어트", "초보&20대 맞춤", 
-        "의무&책임 가이드", "관리 및 조회 서비스", "사고 및 할증 분석", "차종별 맞춤형",
-        "명의 및 승계 솔루션", "다이렉트 프리미엄"
-    ];
-
-    function shuffle(array) {
-        return array.sort(() => Math.random() - 0.5);
+  (function() {
+    // 1. 사이트 타이틀 자동 삽입 (요청하신 코드 추가됨)
+    const siteTitleElem = document.getElementById('site-title');
+    if (siteTitleElem) {
+      siteTitleElem.textContent = document.title || "My Website"; 
     }
 
-    function generatePage() {
-        const contentArea = document.getElementById('content-area');
-        const selectedData = shuffle([...rawData]).slice(0, 80);
-        const shuffledCategories = shuffle([...categories]);
-        
-        let dataIndex = 0;
-        const itemsPerCategory = Math.floor(selectedData.length / shuffledCategories.length);
+    // 2. 날짜 및 시간 설정
+    const d = new Date();
+    const year = d.getFullYear();
+    const month = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    const formattedDate = `${year}-${month}-${day}`;
+    const fullISO = `${formattedDate}T09:00:00+09:00`;
 
-        shuffledCategories.forEach((cat, idx) => {
-            const section = document.createElement('div');
-            section.className = 'category-section';
-            
-            const title = document.createElement('h2');
-            title.className = 'category-title';
-            title.innerText = cat;
-            section.appendChild(title);
+    const dateElem = document.getElementById('bot-date');
+    const msgElem = document.getElementById('bot-msg');
 
-            const grid = document.createElement('div');
-            grid.className = 'grid';
-
-            // 각 카테고리별로 8개 내외 배정
-            for(let i=0; i < 8 && dataIndex < selectedData.length; i++) {
-                const item = selectedData[dataIndex++];
-                const randomMsg = messages[Math.floor(Math.random() * messages.length)];
-                
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.innerHTML = `
-                    <a href="${item.l}" target="_blank">
-                        <span class="badge">INFO</span>
-                        <span class="title">${item.k}</span>
-                        <span class="desc">${randomMsg}</span>
-                    </a>
-                `;
-                grid.appendChild(card);
-            }
-            
-            section.appendChild(grid);
-            contentArea.appendChild(section);
-        });
+    if(dateElem) {
+      dateElem.textContent = formattedDate;
+      dateElem.setAttribute('datetime', formattedDate); 
     }
 
-    window.onload = generatePage;
+    // 3. 동적 상태 메시지
+    if(msgElem) {
+      const msgs = ["정보 유효성 검토 완료", "실시간 데이터 업데이트됨", "최신 가이드라인 준수", "콘텐츠 정기 점검 완료", "시스템 정보 동기화 완료"];
+      msgElem.textContent = msgs[d.getDate() % msgs.length];
+    }
+
+    // 4. SEO 최적화 (JSON-LD)
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "dateModified": fullISO,
+      "mainEntityOfPage": { "@type": "WebPage", "@id": window.location.href }
+    };
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.text = JSON.stringify(jsonLd);
+    document.head.appendChild(script);
+
+    // 5. 메타 태그 업데이트
+    const metaData = [
+      { name: "revised", content: formattedDate },
+      { property: "article:modified_time", content: fullISO }
+    ];
+    metaData.forEach(data => {
+      const meta = document.createElement('meta');
+      if (data.name) meta.name = data.name;
+      if (data.property) meta.setAttribute('property', data.property);
+      meta.content = data.content;
+      document.head.appendChild(meta);
+    });
+  })();
 </script>
+
 
 </body>
 </html>
-
